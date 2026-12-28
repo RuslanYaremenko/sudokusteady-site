@@ -1,5 +1,6 @@
 // Слайдер первого экрана и поле, которое можно дорешать. Без библиотек; ничего не сохраняет и не шлёт.
 (() => {
+  const words = JSON.parse(document.getElementById('words').textContent);
   const stage = document.getElementById('stage');
   const texts = [...stage.querySelectorAll('.copy > div')];
   const phones = [...stage.querySelectorAll('.phone')];
@@ -30,7 +31,7 @@
   }
   function setPaused(paused) {
     stage.classList.toggle('paused', paused);
-    toggle.setAttribute('aria-label', paused ? 'Play the slides' : 'Pause the slides');
+    toggle.setAttribute('aria-label', paused ? words.play : words.pause);
   }
 
   // Время кадра отмеряет заливка клавиши: дошла до края — следующий кадр.
@@ -66,8 +67,11 @@
   let sel = -1;
 
   function label(i, value) {
-    const place = `Row ${Math.floor(i / 9) + 1}, column ${(i % 9) + 1}`;
-    cells[i].setAttribute('aria-label', `${place}, ${value || 'empty'}`);
+    const text = words.cell
+      .replace('{r}', Math.floor(i / 9) + 1)
+      .replace('{c}', (i % 9) + 1)
+      .replace('{v}', value || words.empty);
+    cells[i].setAttribute('aria-label', text);
   }
   function select(i) {
     sel = i;
@@ -84,7 +88,7 @@
   function put(n) {
     if (board.classList.contains('won')) return;
     if (sel < 0) {
-      say.textContent = 'Pick an empty cell first.';
+      say.textContent = words.first;
       return;
     }
     const cell = cells[sel];
@@ -95,20 +99,20 @@
     label(sel, n);
     if (n !== answer[sel]) {
       cell.classList.add('bad');
-      say.textContent = `${n} is already in this row, column or box. Try another.`;
+      say.textContent = words.wrong.replace('{n}', n);
       return;
     }
     const left = gaps.filter((g) => g.textContent !== answer[g.dataset.i]).length;
     if (left > 0) {
-      say.textContent = `That's right. ${left} to go.`;
+      say.textContent = words.right.replace('{n}', left);
       return;
     }
     select(-1);
     board.classList.add('won');
-    say.textContent = 'Solved! Thousands more are waiting in the game. ';
+    say.textContent = `${words.won} `;
     const again = document.createElement('button');
     again.type = 'button';
-    again.textContent = 'Play again';
+    again.textContent = words.again;
     again.addEventListener('click', reset);
     say.append(again);
   }

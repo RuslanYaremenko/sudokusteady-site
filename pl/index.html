@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sudoku Steady – sudoku offline z dużymi cyframi</title>
+<meta name="description" content="Klasyczne sudoku, w które zagrasz bez internetu. Duże, czytelne cyfry, pięć poziomów od Łatwego do Mistrza i nowa łamigłówka każdego dnia. Wkrótce na iPhone.">
+<link rel="canonical" href="https://sudokusteady.com/pl/">
+<link rel="alternate" hreflang="en" href="https://sudokusteady.com/">
+<link rel="alternate" hreflang="uk" href="https://sudokusteady.com/uk/">
+<link rel="alternate" hreflang="ru" href="https://sudokusteady.com/ru/">
+<link rel="alternate" hreflang="de" href="https://sudokusteady.com/de/">
+<link rel="alternate" hreflang="es" href="https://sudokusteady.com/es/">
+<link rel="alternate" hreflang="pl" href="https://sudokusteady.com/pl/">
+<link rel="alternate" hreflang="x-default" href="https://sudokusteady.com/">
+<meta name="google-site-verification" content="Y3PrwiGJq6J49sieYV7wOu2h7DCYR4zrZVxlhT0AMXs">
+<meta property="og:title" content="Sudoku Steady – sudoku offline z dużymi cyframi">
+<meta property="og:description" content="Klasyczne sudoku, w które zagrasz bez internetu. Duże, czytelne cyfry, pięć poziomów od Łatwego do Mistrza i nowa łamigłówka każdego dnia. Wkrótce na iPhone.">
+<meta property="og:url" content="https://sudokusteady.com/pl/">
+<meta property="og:site_name" content="Sudoku Steady">
+<meta property="og:image" content="https://sudokusteady.com/img/share-pl.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sudoku Steady: telefon z sudoku o dużych cyfrach">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1e4fba">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css?v=5">
+<script src="../site.js?v=5" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "WebSite", "name": "Sudoku Steady", "url": "https://sudokusteady.com/"},
+    {
+      "@type": "MobileApplication",
+      "name": "Sudoku Steady: Offline Classic",
+      "alternateName": "Sudoku Steady",
+      "url": "https://sudokusteady.com/",
+      "image": "https://sudokusteady.com/img/icon.png",
+      "description": "Spokojne, klasyczne sudoku z dużymi cyframi, które działa bez internetu.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "iOS",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "author": {"@type": "Person", "name": "Ruslan Yaremenko"}
+    }
+  ]
+}
+</script>
+<script type="application/json" id="words">
+{
+  "cell": "Wiersz {r}, kolumna {c}, {v}",
+  "puste": "puste",
+  "first": "Najpierw wybierz puste pole.",
+  "wrong": "{n} jest już w tym wierszu, kolumnie lub kwadracie. Spróbuj innej.",
+  "right": "Dobrze. Zostało: {n}.",
+  "won": "Rozwiązane! W grze czekają tysiące kolejnych.",
+  "again": "Zagraj jeszcze raz",
+  "play": "Odtwórz slajdy",
+  "pause": "Zatrzymaj slajdy"
+}
+</script>
+</head>
+<body>
+<section class="stage" id="stage" aria-roledescription="carousel" aria-label="Jak wygląda gra">
+<div class="shell">
+<h1 class="brand"><img src="../img/icon.png" alt="" width="48" height="48">Sudoku Steady</h1>
+<p class="early">Wkrótce w App Store</p>
+<div class="copy">
+<div data-color="#1e4fba" class="on"><h2>Spokojne, klasyczne sudoku</h2><p>Bez hałasu i pośpiechu. Tylko plansza i twoja następna cyfra.</p></div>
+<div data-color="#0f7a8a"><h2>Czytelne cyfry</h2><p>Duże i bardzo duże cyfry oraz przyciski, w które łatwo trafić.</p></div>
+<div data-color="#17695f"><h2>Działa bez internetu</h2><p>Wszystkie łamigłówki masz już w telefonie: graj w samolocie albo w pociągu.</p></div>
+<div data-color="#a94a24"><h2>Codziennie nowa łamigłówka</h2><p>Taka sama dla wszystkich. Swoją serię zobaczysz w kalendarzu.</p></div>
+<div data-color="#5a3fa8"><h2>Notatki i podpowiedzi</h2><p>Zapisuj możliwe cyfry. Gdy utkniesz, podpowiedź wypełni pole.</p></div>
+<div data-color="#0d1b33"><h2>Wygodne dla oczu w nocy</h2><p>Motyw jasny, ciemny i o wysokim kontraście: wybierz swój.</p></div>
+</div>
+<div class="reel" id="reel">
+<div class="phone" style="--d:0;--a:0"><img src="../img/screen-1.jpg" width="800" height="1731" alt="Rozgrywka sudoku" draggable="false"></div>
+<div class="phone" style="--d:1;--a:1"><img src="../img/screen-2.jpg" width="800" height="1731" alt="Ta sama gra z większymi cyframi" draggable="false"></div>
+<div class="phone" style="--d:2;--a:2" data-far><img src="../img/screen-3.jpg" width="800" height="1731" alt="Gra w trybie samolotowym" draggable="false"></div>
+<div class="phone" style="--d:3;--a:2" data-far><img src="../img/screen-4.jpg" width="800" height="1731" alt="Kalendarz wyzwań dnia" draggable="false"></div>
+<div class="phone" style="--d:4;--a:2" data-far><img src="../img/screen-5.jpg" width="800" height="1731" alt="Gra z notatkami" draggable="false"></div>
+<div class="phone" style="--d:5;--a:2" data-far><img src="../img/screen-6.jpg" width="800" height="1731" alt="Gra w ciemnym motywie" draggable="false"></div>
+</div>
+<div class="controls">
+<div class="keys" id="keys">
+<button type="button" aria-label="1: Spokojne, klasyczne sudoku" aria-current="true">1</button>
+<button type="button" aria-label="2: Czytelne cyfry">2</button>
+<button type="button" aria-label="3: Działa bez internetu">3</button>
+<button type="button" aria-label="4: Codziennie nowa łamigłówka">4</button>
+<button type="button" aria-label="5: Notatki i podpowiedzi">5</button>
+<button type="button" aria-label="6: Wygodne dla oczu w nocy">6</button>
+</div>
+<button type="button" class="toggle" id="toggle" aria-label="Zatrzymaj slajdy"><svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>
+</div>
+</div>
+</section>
+<main>
+<section class="try">
+<div class="shell">
+<div>
+<div class="board" id="board" role="group" aria-label="Plansza sudoku">
+<button type="button" class="cell r0" style="--w:0" data-i="0" aria-label="Wiersz 1, kolumna 1, puste"></button><div class="cell r0" style="--w:1">3</div><div class="cell r0" style="--w:2">8</div><div class="cell r0" style="--w:3">5</div><div class="cell r0" style="--w:4">9</div><div class="cell r0" style="--w:5">2</div><div class="cell r0" style="--w:6">6</div><div class="cell r0" style="--w:7">1</div><div class="cell r0" style="--w:8">4</div>
+<div class="cell r1" style="--w:1">6</div><div class="cell r1" style="--w:2">9</div><div class="cell r1" style="--w:3">5</div><button type="button" class="cell r1" style="--w:4" data-i="12" aria-label="Wiersz 2, kolumna 4, puste"></button><div class="cell r1" style="--w:5">7</div><div class="cell r1" style="--w:6">1</div><div class="cell r1" style="--w:7">8</div><div class="cell r1" style="--w:8">3</div><div class="cell r1" style="--w:9">2</div>
+<div class="cell r2" style="--w:2">2</div><div class="cell r2" style="--w:3">1</div><div class="cell r2" style="--w:4">4</div><div class="cell r2" style="--w:5">6</div><div class="cell r2" style="--w:6">8</div><div class="cell r2" style="--w:7">3</div><button type="button" class="cell r2" style="--w:8" data-i="24" aria-label="Wiersz 3, kolumna 7, puste"></button><div class="cell r2" style="--w:9">9</div><div class="cell r2" style="--w:10">5</div>
+<div class="cell r3" style="--w:3">3</div><button type="button" class="cell r3" style="--w:4" data-i="28" aria-label="Wiersz 4, kolumna 2, puste"></button><div class="cell r3" style="--w:5">9</div><div class="cell r3" style="--w:6">2</div><div class="cell r3" style="--w:7">1</div><div class="cell r3" style="--w:8">5</div><div class="cell r3" style="--w:9">4</div><div class="cell r3" style="--w:10">6</div><div class="cell r3" style="--w:11">7</div>
+<div class="cell r4" style="--w:4">1</div><div class="cell r4" style="--w:5">4</div><div class="cell r4" style="--w:6">7</div><div class="cell r4" style="--w:7">9</div><button type="button" class="cell r4" style="--w:8" data-i="40" aria-label="Wiersz 5, kolumna 5, puste"></button><div class="cell r4" style="--w:9">8</div><div class="cell r4" style="--w:10">5</div><div class="cell r4" style="--w:11">2</div><div class="cell r4" style="--w:12">3</div>
+<div class="cell r5" style="--w:5">5</div><div class="cell r5" style="--w:6">6</div><div class="cell r5" style="--w:7">2</div><div class="cell r5" style="--w:8">3</div><div class="cell r5" style="--w:9">4</div><div class="cell r5" style="--w:10">7</div><div class="cell r5" style="--w:11">9</div><div class="cell r5" style="--w:12">8</div><button type="button" class="cell r5" style="--w:13" data-i="53" aria-label="Wiersz 6, kolumna 9, puste"></button>
+<div class="cell r6" style="--w:6">4</div><div class="cell r6" style="--w:7">7</div><div class="cell r6" style="--w:8">3</div><div class="cell r6" style="--w:9">8</div><div class="cell r6" style="--w:10">2</div><button type="button" class="cell r6" style="--w:11" data-i="59" aria-label="Wiersz 7, kolumna 6, puste"></button><div class="cell r6" style="--w:12">1</div><div class="cell r6" style="--w:13">5</div><div class="cell r6" style="--w:14">6</div>
+<div class="cell r7" style="--w:7">9</div><div class="cell r7" style="--w:8">2</div><button type="button" class="cell r7" style="--w:9" data-i="65" aria-label="Wiersz 8, kolumna 3, puste"></button><div class="cell r7" style="--w:10">7</div><div class="cell r7" style="--w:11">5</div><div class="cell r7" style="--w:12">6</div><div class="cell r7" style="--w:13">3</div><div class="cell r7" style="--w:14">4</div><div class="cell r7" style="--w:15">8</div>
+<div class="cell r8" style="--w:8">8</div><div class="cell r8" style="--w:9">5</div><div class="cell r8" style="--w:10">6</div><div class="cell r8" style="--w:11">1</div><div class="cell r8" style="--w:12">3</div><div class="cell r8" style="--w:13">4</div><div class="cell r8" style="--w:14">2</div><button type="button" class="cell r8" style="--w:15" data-i="79" aria-label="Wiersz 9, kolumna 8, puste"></button><div class="cell r8" style="--w:16">9</div>
+</div>
+<div class="pad" id="pad" role="group" aria-label="Cyfry"><button type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button">4</button><button type="button">5</button><button type="button">6</button><button type="button">7</button><button type="button">8</button><button type="button">9</button></div>
+</div>
+<div class="text">
+<h2 class="big">Spróbuj dokończyć tę planszę</h2>
+<p>Dziewięć pól jest pustych: po jednym w każdym wierszu, kolumnie i kwadracie. Do każdego pasuje tylko jedna cyfra.</p>
+<p>Gra ma pięć poziomów, od Łatwego do Mistrza. Każda łamigłówka jest sprawdzona i ma dokładnie jedno rozwiązanie.</p>
+<p class="say" id="say" aria-live="polite">Wybierz puste pole, a potem cyfrę.</p>
+</div>
+</div>
+</section>
+<section class="faq">
+<div class="shell">
+<h2 class="big">Co warto wiedzieć przed grą</h2>
+<div class="answers">
+<div><h3>Czy gra działa bez internetu?</h3><p>Tak. Wszystkie łamigłówki masz już w telefonie, także tę codzienną. Połączenie jest potrzebne tylko do zakupu usunięcia reklam lub przywrócenia zakupu.</p></div>
+<div><h3>Czy jest darmowa?</h3><p>Tak, wszystkie pięć poziomów i codzienna łamigłówka są darmowe. Gra wyświetla reklamy. Jednorazowy zakup usuwa reklamy między grami i limit podpowiedzi. Nie ma subskrypcji.</p></div>
+<div><h3>Kiedy zobaczę reklamę?</h3><p>Czasem po ukończonej łamigłówce, nigdy przy uruchomieniu gry. W trakcie gry reklama włącza się tylko wtedy, gdy tego chcesz: aby dostać kolejną podpowiedź albo grać dalej po wyczerpaniu limitu błędów.</p></div>
+<div><h3>Jak trudne są łamigłówki?</h3><p>Jest pięć poziomów: Łatwy, Średni, Trudny, Ekspert i Mistrz. Poziom zależy od logiki potrzebnej do rozwiązania, a nie od liczby pustych pól.</p></div>
+<div><h3>Czy mogę powiększyć cyfry?</h3><p>Tak. Wybierz duże lub bardzo duże cyfry w Ustawieniach. Jest też motyw jasny, ciemny i o wysokim kontraście oraz tryb dla daltonistów.</p></div>
+<div><h3>Co, jeśli utknę?</h3><p>Wybierz pole, a podpowiedź wpisze właściwą cyfrę. Na poziomie Łatwym masz 5 darmowych podpowiedzi na grę, na pozostałych 3.</p></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="end">
+<div class="shell">
+<h2 class="big">Za darmo i bez konta</h2>
+<p>Wybierz poziom i zacznij. Twoje gry i statystyki zostają w telefonie.</p>
+<span class="soon">Wkrótce w App Store</span>
+<nav class="links" aria-label="Więcej"><a href="../privacy/" hreflang="en">Polityka prywatności (po angielsku)</a><a href="support/">Pomoc</a></nav>
+<nav class="links langs" aria-label="Język"><a href="/" lang="en" hreflang="en">English</a><a href="/uk/" lang="uk" hreflang="uk">Українська</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/pl/" aria-current="page" lang="pl" hreflang="pl">Polski</a></nav>
+</div>
+</footer>
+</body>
+</html>

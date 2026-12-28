@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sudoku Steady – судоку офлайн з великими цифрами</title>
+<meta name="description" content="Класичне судоку, у яке можна грати без інтернету. Великі цифри, п’ять рівнів від Легкого до Майстра й нова головоломка щодня. Незабаром на iPhone.">
+<link rel="canonical" href="https://sudokusteady.com/uk/">
+<link rel="alternate" hreflang="en" href="https://sudokusteady.com/">
+<link rel="alternate" hreflang="uk" href="https://sudokusteady.com/uk/">
+<link rel="alternate" hreflang="ru" href="https://sudokusteady.com/ru/">
+<link rel="alternate" hreflang="de" href="https://sudokusteady.com/de/">
+<link rel="alternate" hreflang="es" href="https://sudokusteady.com/es/">
+<link rel="alternate" hreflang="pl" href="https://sudokusteady.com/pl/">
+<link rel="alternate" hreflang="x-default" href="https://sudokusteady.com/">
+<meta name="google-site-verification" content="Y3PrwiGJq6J49sieYV7wOu2h7DCYR4zrZVxlhT0AMXs">
+<meta property="og:title" content="Sudoku Steady – судоку офлайн з великими цифрами">
+<meta property="og:description" content="Класичне судоку, у яке можна грати без інтернету. Великі цифри, п’ять рівнів від Легкого до Майстра й нова головоломка щодня. Незабаром на iPhone.">
+<meta property="og:url" content="https://sudokusteady.com/uk/">
+<meta property="og:site_name" content="Sudoku Steady">
+<meta property="og:image" content="https://sudokusteady.com/img/share-uk.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sudoku Steady: телефон із грою в судоку з великими цифрами">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1e4fba">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css?v=5">
+<script src="../site.js?v=5" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "WebSite", "name": "Sudoku Steady", "url": "https://sudokusteady.com/"},
+    {
+      "@type": "MobileApplication",
+      "name": "Sudoku Steady: Offline Classic",
+      "alternateName": "Sudoku Steady",
+      "url": "https://sudokusteady.com/",
+      "image": "https://sudokusteady.com/img/icon.png",
+      "description": "Спокійне класичне судоку з великими цифрами, яке працює без інтернету.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "iOS",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "author": {"@type": "Person", "name": "Ruslan Yaremenko"}
+    }
+  ]
+}
+</script>
+<script type="application/json" id="words">
+{
+  "cell": "Рядок {r}, стовпець {c}, {v}",
+  "порожньо": "порожньо",
+  "first": "Спочатку виберіть порожню клітинку.",
+  "wrong": "{n} вже є в цьому рядку, стовпці чи квадраті. Спробуйте іншу.",
+  "right": "Правильно. Залишилось: {n}.",
+  "won": "Розв’язано! У грі на вас чекають ще тисячі.",
+  "again": "Зіграти ще раз",
+  "play": "Запустити слайди",
+  "pause": "Зупинити слайди"
+}
+</script>
+</head>
+<body>
+<section class="stage" id="stage" aria-roledescription="carousel" aria-label="Який вигляд має гра">
+<div class="shell">
+<h1 class="brand"><img src="../img/icon.png" alt="" width="48" height="48">Sudoku Steady</h1>
+<p class="early">Незабаром в App Store</p>
+<div class="copy">
+<div data-color="#1e4fba" class="on"><h2>Спокійне класичне судоку</h2><p>Без шуму й поспіху. Лише поле й ваша наступна цифра.</p></div>
+<div data-color="#0f7a8a"><h2>Цифри, які легко читати</h2><p>Цифри великі й дуже великі, а в кнопки легко влучити.</p></div>
+<div data-color="#17695f"><h2>Працює без інтернету</h2><p>Усі головоломки вже є на телефоні: грайте в літаку чи в потязі.</p></div>
+<div data-color="#a94a24"><h2>Нова головоломка щодня</h2><p>Вона однакова для всіх. Ваша серія видна в календарі.</p></div>
+<div data-color="#5a3fa8"><h2>Нотатки й підказки</h2><p>Записуйте можливі цифри. Якщо застрягли, підказка заповнить клітинку.</p></div>
+<div data-color="#0d1b33"><h2>Зручно для очей уночі</h2><p>Світла, темна й контрастна теми: виберіть свою.</p></div>
+</div>
+<div class="reel" id="reel">
+<div class="phone" style="--d:0;--a:0"><img src="../img/screen-1.jpg" width="800" height="1731" alt="Партія судоку" draggable="false"></div>
+<div class="phone" style="--d:1;--a:1"><img src="../img/screen-2.jpg" width="800" height="1731" alt="Та сама партія з більшими цифрами" draggable="false"></div>
+<div class="phone" style="--d:2;--a:2" data-far><img src="../img/screen-3.jpg" width="800" height="1731" alt="Партія в режимі польоту" draggable="false"></div>
+<div class="phone" style="--d:3;--a:2" data-far><img src="../img/screen-4.jpg" width="800" height="1731" alt="Календар завдань дня" draggable="false"></div>
+<div class="phone" style="--d:4;--a:2" data-far><img src="../img/screen-5.jpg" width="800" height="1731" alt="Партія з нотатками" draggable="false"></div>
+<div class="phone" style="--d:5;--a:2" data-far><img src="../img/screen-6.jpg" width="800" height="1731" alt="Партія в темній темі" draggable="false"></div>
+</div>
+<div class="controls">
+<div class="keys" id="keys">
+<button type="button" aria-label="1: Спокійне класичне судоку" aria-current="true">1</button>
+<button type="button" aria-label="2: Цифри, які легко читати">2</button>
+<button type="button" aria-label="3: Працює без інтернету">3</button>
+<button type="button" aria-label="4: Нова головоломка щодня">4</button>
+<button type="button" aria-label="5: Нотатки й підказки">5</button>
+<button type="button" aria-label="6: Зручно для очей уночі">6</button>
+</div>
+<button type="button" class="toggle" id="toggle" aria-label="Зупинити слайди"><svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>
+</div>
+</div>
+</section>
+<main>
+<section class="try">
+<div class="shell">
+<div>
+<div class="board" id="board" role="group" aria-label="Поле судоку">
+<button type="button" class="cell r0" style="--w:0" data-i="0" aria-label="Рядок 1, стовпець 1, порожньо"></button><div class="cell r0" style="--w:1">3</div><div class="cell r0" style="--w:2">8</div><div class="cell r0" style="--w:3">5</div><div class="cell r0" style="--w:4">9</div><div class="cell r0" style="--w:5">2</div><div class="cell r0" style="--w:6">6</div><div class="cell r0" style="--w:7">1</div><div class="cell r0" style="--w:8">4</div>
+<div class="cell r1" style="--w:1">6</div><div class="cell r1" style="--w:2">9</div><div class="cell r1" style="--w:3">5</div><button type="button" class="cell r1" style="--w:4" data-i="12" aria-label="Рядок 2, стовпець 4, порожньо"></button><div class="cell r1" style="--w:5">7</div><div class="cell r1" style="--w:6">1</div><div class="cell r1" style="--w:7">8</div><div class="cell r1" style="--w:8">3</div><div class="cell r1" style="--w:9">2</div>
+<div class="cell r2" style="--w:2">2</div><div class="cell r2" style="--w:3">1</div><div class="cell r2" style="--w:4">4</div><div class="cell r2" style="--w:5">6</div><div class="cell r2" style="--w:6">8</div><div class="cell r2" style="--w:7">3</div><button type="button" class="cell r2" style="--w:8" data-i="24" aria-label="Рядок 3, стовпець 7, порожньо"></button><div class="cell r2" style="--w:9">9</div><div class="cell r2" style="--w:10">5</div>
+<div class="cell r3" style="--w:3">3</div><button type="button" class="cell r3" style="--w:4" data-i="28" aria-label="Рядок 4, стовпець 2, порожньо"></button><div class="cell r3" style="--w:5">9</div><div class="cell r3" style="--w:6">2</div><div class="cell r3" style="--w:7">1</div><div class="cell r3" style="--w:8">5</div><div class="cell r3" style="--w:9">4</div><div class="cell r3" style="--w:10">6</div><div class="cell r3" style="--w:11">7</div>
+<div class="cell r4" style="--w:4">1</div><div class="cell r4" style="--w:5">4</div><div class="cell r4" style="--w:6">7</div><div class="cell r4" style="--w:7">9</div><button type="button" class="cell r4" style="--w:8" data-i="40" aria-label="Рядок 5, стовпець 5, порожньо"></button><div class="cell r4" style="--w:9">8</div><div class="cell r4" style="--w:10">5</div><div class="cell r4" style="--w:11">2</div><div class="cell r4" style="--w:12">3</div>
+<div class="cell r5" style="--w:5">5</div><div class="cell r5" style="--w:6">6</div><div class="cell r5" style="--w:7">2</div><div class="cell r5" style="--w:8">3</div><div class="cell r5" style="--w:9">4</div><div class="cell r5" style="--w:10">7</div><div class="cell r5" style="--w:11">9</div><div class="cell r5" style="--w:12">8</div><button type="button" class="cell r5" style="--w:13" data-i="53" aria-label="Рядок 6, стовпець 9, порожньо"></button>
+<div class="cell r6" style="--w:6">4</div><div class="cell r6" style="--w:7">7</div><div class="cell r6" style="--w:8">3</div><div class="cell r6" style="--w:9">8</div><div class="cell r6" style="--w:10">2</div><button type="button" class="cell r6" style="--w:11" data-i="59" aria-label="Рядок 7, стовпець 6, порожньо"></button><div class="cell r6" style="--w:12">1</div><div class="cell r6" style="--w:13">5</div><div class="cell r6" style="--w:14">6</div>
+<div class="cell r7" style="--w:7">9</div><div class="cell r7" style="--w:8">2</div><button type="button" class="cell r7" style="--w:9" data-i="65" aria-label="Рядок 8, стовпець 3, порожньо"></button><div class="cell r7" style="--w:10">7</div><div class="cell r7" style="--w:11">5</div><div class="cell r7" style="--w:12">6</div><div class="cell r7" style="--w:13">3</div><div class="cell r7" style="--w:14">4</div><div class="cell r7" style="--w:15">8</div>
+<div class="cell r8" style="--w:8">8</div><div class="cell r8" style="--w:9">5</div><div class="cell r8" style="--w:10">6</div><div class="cell r8" style="--w:11">1</div><div class="cell r8" style="--w:12">3</div><div class="cell r8" style="--w:13">4</div><div class="cell r8" style="--w:14">2</div><button type="button" class="cell r8" style="--w:15" data-i="79" aria-label="Рядок 9, стовпець 8, порожньо"></button><div class="cell r8" style="--w:16">9</div>
+</div>
+<div class="pad" id="pad" role="group" aria-label="Цифри"><button type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button">4</button><button type="button">5</button><button type="button">6</button><button type="button">7</button><button type="button">8</button><button type="button">9</button></div>
+</div>
+<div class="text">
+<h2 class="big">Спробуйте завершити це судоку</h2>
+<p>Порожніх клітинок дев’ять: по одній у кожному рядку, стовпці й квадраті. Для кожної є лише одна правильна цифра.</p>
+<p>У грі п’ять рівнів, від Легкого до Майстра. Кожну головоломку перевірено: розв’язок лише один.</p>
+<p class="say" id="say" aria-live="polite">Виберіть порожню клітинку, потім цифру.</p>
+</div>
+</div>
+</section>
+<section class="faq">
+<div class="shell">
+<h2 class="big">Що варто знати перед грою</h2>
+<div class="answers">
+<div><h3>Чи працює гра без інтернету?</h3><p>Так. Усі головоломки вже є на телефоні, і щоденна теж. Інтернет потрібен лише для того, щоб купити вимкнення реклами або відновити покупку.</p></div>
+<div><h3>Чи вона безкоштовна?</h3><p>Так, усі п’ять рівнів і щоденна головоломка безкоштовні. У грі є реклама. Разова покупка прибирає рекламу між партіями та обмеження на підказки. Підписки немає.</p></div>
+<div><h3>Коли з’являється реклама?</h3><p>Іноді після завершеної партії й ніколи під час запуску гри. Посеред партії реклама вмикається лише за вашим бажанням: щоб отримати ще одну підказку або грати далі після ліміту помилок.</p></div>
+<div><h3>Наскільки складні головоломки?</h3><p>Є п’ять рівнів: Легкий, Середній, Складний, Експерт і Майстер. Рівень залежить від логічних прийомів, потрібних для розв’язання, а не від кількості порожніх клітинок.</p></div>
+<div><h3>Чи можна збільшити цифри?</h3><p>Так. Виберіть великі або дуже великі цифри в Налаштуваннях. Також є світла, темна й контрастна теми та режим для дальтоніків.</p></div>
+<div><h3>А якщо я не знаю, що робити далі?</h3><p>Виберіть клітинку, і підказка поставить правильну цифру. На Легкому рівні є 5 безкоштовних підказок на партію, на інших – 3.</p></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="end">
+<div class="shell">
+<h2 class="big">Безкоштовно й без реєстрації</h2>
+<p>Виберіть рівень і починайте. Ваші партії та статистика залишаються на телефоні.</p>
+<span class="soon">Незабаром в App Store</span>
+<nav class="links" aria-label="Інше"><a href="../privacy/" hreflang="en">Політика конфіденційності (англійською)</a><a href="support/">Підтримка</a></nav>
+<nav class="links langs" aria-label="Мова"><a href="/" lang="en" hreflang="en">English</a><a href="/uk/" aria-current="page" lang="uk" hreflang="uk">Українська</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/pl/" lang="pl" hreflang="pl">Polski</a></nav>
+</div>
+</footer>
+</body>
+</html>

@@ -432,6 +432,18 @@ button.cell:focus-visible {
   text-underline-offset: 0.25em;
 }
 
+.links.langs {
+  margin-top: 8px;
+}
+.langs a {
+  color: #c9d5ee;
+}
+.langs [aria-current] {
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+}
+
 /* Политика и поддержка. */
 .top .brand {
   margin-inline: auto;
