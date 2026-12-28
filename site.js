@@ -45,6 +45,15 @@
     threshold: 0.25,
   }).observe(stage);
 
+  // Список языков закрывается щелчком мимо и клавишей Escape.
+  const lang = document.querySelector('.lang');
+  addEventListener('click', (e) => lang.contains(e.target) || (lang.open = false));
+  lang.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !lang.open) return;
+    lang.open = false;
+    lang.querySelector('summary').focus();
+  });
+
   let from = null;
   reel.addEventListener('pointerdown', (e) => (from = e.clientX));
   addEventListener('pointerup', (e) => {
