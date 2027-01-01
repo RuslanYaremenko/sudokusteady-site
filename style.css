@@ -151,8 +151,13 @@ button {
   border-radius: 14px;
   background: var(--white);
   color: var(--ink);
-  font-weight: 700;
   line-height: 1.25;
+  text-decoration: none;
+}
+.early small,
+.soon small {
+  display: block;
+  font-size: 0.875rem;
 }
 .brand img {
   width: 48px;
@@ -487,14 +492,16 @@ button.cell:focus-visible {
 }
 .soon {
   display: inline-flex;
-  align-items: center;
+  flex-direction: column;
+  justify-content: center;
   min-height: 60px;
   padding: 0 26px;
   border-radius: 18px;
   background: var(--white);
   color: var(--ink);
-  font-weight: 700;
   font-size: 1.2rem;
+  line-height: 1.25;
+  text-decoration: none;
 }
 .links {
   display: flex;
@@ -616,7 +623,7 @@ button.cell:focus-visible {
 /* Рядом с названием плашке тесно: ставим её под текст кадра. */
 @media (max-width: 860px) {
   .copy {
-    padding-bottom: 60px;
+    padding-bottom: 76px;
   }
   .early {
     grid-area: 2 / 1;
